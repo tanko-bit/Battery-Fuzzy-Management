@@ -1,0 +1,6 @@
+{"written":"before any run on the test conditions below; not lodged with a registry",
+ "frozen":{"gate_NIS":6.63,"switch_threshold_A":0.08,"switch_tau_s":900,"voltage_margin_V":0.05,"supervisor":"IT2 with fixed confidence (residual confidence removed)"},
+ "A_gating":{"data":"-10 and -20 degC UDDS,HWFET,LA92,US06","faults":"offset,stuck,spikes,burst, plus none","seeds":32,"pass":"SOC tracking RMSE under faults >=10% below ungated, Wilcoxon p<0.05; no-fault not more than 0.02 pp worse"},
+ "B_switch_replay":{"seeds":20,"pass":"bias: RMSE >=20% below EKF; noise only: not more than 0.1 pp above"},
+ "C_switch_closed_loop":{"seeds":32,"pass":"with bias: tracking RMSE >=10% below EKF; noise only: not more than 0.05 pp above"},
+ "D_voltage":{"data":"-20,-10,0 degC; new, 80%, 70% health; none, dropout, temperature bias, +0.2 V voltage offset","seeds":10,"pass":"zero samples below 2.8 V while discharging"}}

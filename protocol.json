@@ -1,0 +1,26 @@
+{
+ "written": "before any run on the test conditions below",
+ "R1_confidence": {
+  "data": "0 degC UDDS, HWFET, LA92, US06 (not used before)",
+  "faults": "voltage offset, stuck, spikes, noise burst, 400-520 s",
+  "seeds": 32,
+  "sample_size": "pilot n=31 for a 10% difference, alpha .05, power .80; rounded to 32",
+  "pass": "D SOC tracking RMSE at least 10% below C and Holm p<0.05"
+ },
+ "R2_voltage": {
+  "margin_V": 0.05,
+  "seeds": 20,
+  "pass": "zero samples with true V<2.8 V while discharging"
+ },
+ "R3_bias": {
+  "Qb": 1e-08,
+  "Pb": 0.01,
+  "seeds": 20,
+  "pass": "SOC RMSE under current bias at least 20% below EKF AND no more than 0.1 pp worse without bias"
+ },
+ "R4_pack": {
+  "seeds": 20,
+  "pass": "no sample above 60 degC and none below 2.8 V"
+ },
+ "multiplicity": "Holm across R1 comparisons"
+}

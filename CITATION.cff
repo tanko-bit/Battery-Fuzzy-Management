@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software as below."
+title: "Analysis code: handling sensor measurement uncertainty in battery management"
+authors:
+  - family-names: "[FAMILY NAME]"
+    given-names: "[GIVEN NAMES]"
+license: MIT
+version: "1.0.0"
